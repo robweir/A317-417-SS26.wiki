@@ -321,7 +321,7 @@ Other:
 
 ## One-Liners
 
-- [If someone from the 1950s suddenly appeared today, what would be the most difficult thing to explain to them about life today?](http://www.themachinestarts.com/article_images/redditq.jpg)
+- [If someone from the 1950s suddenly appeared today, what would be the most difficult thing to explain to them about life today?](https://www.reddit.com/r/AskReddit/comments/15yaap/comment/c7qyp13/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1&utm_content=share_button)
 - [Do websites need to look exactly the same in every browser?](http://dowebsitesneedtolookexactlythesameineverybrowser.com)
 - [Should I use a carousel?](http://shouldiuseacarousel.com)
 - [How To Pronounce "Gif"](http://i.imgur.com/Um74r.gif)
