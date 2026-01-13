@@ -64,6 +64,7 @@ and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestat
 
 ## Design Philosophy
 
+- [It's hard to justify Tahoe icons](https://tonsky.me/blog/tahoe-icons/)
 - [Style Versus Design](https://web.archive.org/web/20110330203746/http://www.adobe.com/designcenter/dialogbox/stylevsdesign/)
 - [Object-Oriented UX](http://alistapart.com/article/object-oriented-ux)
 - [What the Heck Is Inclusive Design?](https://24ways.org/2016/what-the-heck-is-inclusive-design/)
