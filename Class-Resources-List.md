@@ -12,7 +12,7 @@ and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestat
 - [The Future Mundane](https://vimeo.com/139358108)
 - [Metaphors We Web By](https://maggieappleton.com/metaphors-web)
 - [A Recipe to Your Own Home-Coded Personal Website](https://yesterweb.org/zine/issue-02/02/)
-- [When Women Make Headlines](https://pudding.cool/2022/02/women-in-headlines/)
+
 - [Chesterton’s Fence: A Lesson in Second Order Thinking](https://fs.blog/chestertons-fence/)
 - [Misconceptions about geography](https://storymaps.arcgis.com/stories/1e7f582d478a4b99bd0c70fffeac4c8b)
 - [Enclaves and Exclaves](https://storymaps.arcgis.com/stories/e927741a6a1c4157a1e3a91a2645f3f8)
@@ -33,15 +33,11 @@ and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestat
 - [The Slow Web](http://jackcheng.com/the-slow-web)
 - [The Web We Have To Save](https://medium.com/matter/the-web-we-have-to-save-2eb1fe15a426#.qwq77canx)
 - [Continuum](https://adactio.com/journal/6692/)
-- [The Long Web](http://aneventapart.com/news/post/the-long-web-by-jeremy-keith-an-event-apart-video)
-- [An Oral History of the Hamburger Menu](https://www.invisionapp.com/inside-design/an-oral-history-of-the-hamburger-icon-from-the-people-who-were-there/)
 - [What Comes Next is the Future](https://vimeo.com/177267839)
 - [What We Get Wrong About Technology](http://timharford.com/2017/08/what-we-get-wrong-about-technology/)
 - [12 Things Everyone Should Understand about Tech](https://anildash.com/2018/04/07/12-things-everyone-should-understand-about-tech/)
-- [Sarah Parmenter for coders, designers and really anyone with dreams in general.](https://www.youtube.com/watch?v=kf5MF38XgqY&t=)
 - [The Missing Building Blocks of the Web](https://medium.com/@anildash/the-missing-building-blocks-of-the-web-3fa490ae5cbc)
 - [The Building Blocks of the Indie Web](https://www.youtube.com/watch?v=GZUq1kF4wXk)
-- [Dear Developer: The Web Isn't About You](https://sonniesedge.co.uk/talks/dear-developer)
 
 ## Designing With Kindness
 - [Inadvertent Algorithmic Cruelty](http://meyerweb.com/eric/thoughts/2014/12/24/inadvertent-algorithmic-cruelty/)
@@ -217,6 +213,7 @@ Nontraditional paging:
 Meant to be seen, not read: 
 - [Trump's Lies](https://www.nytimes.com/interactive/2017/06/23/opinion/trumps-lies.html)
 - [Every time Ford and Kavanaugh dodged a question, in one chart](https://www.vox.com/platform/amp/policy-and-politics/2018/9/28/17914308/kavanaugh-ford-question-dodge-hearing-chart)
+- [When Women Make Headlines](https://pudding.cool/2022/02/women-in-headlines/)
 
 Annotations: 
 - [A field guide to the musical leitmotifs of Star Wars](https://www.newyorker.com/culture/culture-desk/a-field-guide-to-the-musical-leitmotifs-of-star-wars)
