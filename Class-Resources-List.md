@@ -98,7 +98,6 @@ and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestat
 - [Learn Layout](http://learnlayout.com)
 - [CSS Font Sizing](http://bitsofco.de/css-font-sizing/)
 - [CSS Validator](https://jigsaw.w3.org/css-validator/)
-- [The CSS Cascade](https://wattenberger.com/blog/css-cascade)
 - [Can I still use "px"?](http://vanseodesign.com/css/em-px/)
 - [CSS3 Cheat Sheet](http://websitesetup.org/css3-cheat-sheet/)
 - [Vertical Alignment in CSS](http://zerosixthree.se/vertical-align-anything-with-just-3-lines-of-css/)
