@@ -163,7 +163,7 @@ and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestat
 - [Jet Brains Mono (Code font example)](https://www.jetbrains.com/lp/mono/)
 - [The Equilateral Triangle of a
 Perfect Paragraph](https://betterwebtype.com/triangle)
-- [Type Connection (A Typography Dating Game)](http://www.typeconnection.com/index.php)
+- [Type Connection (A Typography Dating Game)](https://davidpraznik.com/en/type-connection-typographic-dating-game/)
 - [Jason Santa Maria at AEA: "On Web Typography"](https://vimeo.com/59237572)
 - [Typograph: Scale and Rhythm](http://lamb.cc/typograph/)
 - [Jessica Hische's Gatsby type game](http://jessicahische.is/internetting/gatsby/)
