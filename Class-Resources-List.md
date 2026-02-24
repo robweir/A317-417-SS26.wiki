@@ -138,6 +138,7 @@ and the American Dream](https://www.nytimes.com/interactive/2023/06/23/realestat
 - [Labs by Jen Simmons](http://labs.jensimmons.com/)
 - [Grid By Example](https://gridbyexample.com/learn/)
 - [Grid Cheat Sheet](http://grid.malven.co)
+- [CSS-Tricks Grid Cheat Sheet](https://css-tricks.com/complete-guide-css-grid-layout/)
 - [Adding Grid to an existing design](https://alistapart.com/article/practical-grid)
 - [CSS Grid Garden](http://cssgridgarden.com)
 - [Here's a Super Quick Way to Try out CSS Grid](http://jensimmons.com/post/aug-15-2017/heres-super-quick-way-try-out-css-grid)
